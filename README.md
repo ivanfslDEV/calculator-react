@@ -3,8 +3,6 @@
 A simple and responsive calculator built with **React**.  
 This project was created to practice React fundamentals such as components, state management, and event handling.
 
----
-
 ## 🚀 Features
 
 - Basic arithmetic operations: addition, subtraction, multiplication, and division  
@@ -12,13 +10,9 @@ This project was created to practice React fundamentals such as components, stat
 - Responsive layout for desktop and mobile  
 - Built with functional components
 
----
-
 ## 🛠️ Technologies
 
 - [React](https://react.dev/)
-
----
 
 ## 🧩 Installation & Setup
 
